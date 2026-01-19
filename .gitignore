@@ -1,0 +1,42 @@
+# Fichiers d'environnement (contiennent des secrets)
+.env
+.env.local
+.env.production
+
+# Credentials Kaggle
+kaggle.json
+.kaggle/
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Modèles entraînés volumineux (peuvent être régénérés avec regenerate_models.py)
+*.pkl
+*.joblib
+
+# Fichiers de hash du dataset
+dataset_hash.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dossiers temporaires
+/tmp/

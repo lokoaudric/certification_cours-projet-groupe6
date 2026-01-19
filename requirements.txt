@@ -1,0 +1,9 @@
+pandas
+scikit-learn>=1.7.2
+joblib
+fastapi
+uvicorn
+streamlit
+requests
+xgboost
+kaggle
